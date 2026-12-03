@@ -1,0 +1,160 @@
+{
+ "shape": [
+  7043,
+  21
+ ],
+ "dup_ids": 0,
+ "missing_total_charges": 11,
+ "missing_tc_tenure": [
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0
+ ],
+ "churn_counts": {
+  "No": 5174,
+  "Yes": 1869
+ },
+ "churn_rate": 0.2653698707936959,
+ "num_desc": {
+  "tenure": {
+   "count": 7043.0,
+   "mean": 32.37,
+   "std": 24.56,
+   "min": 0.0,
+   "25%": 9.0,
+   "50%": 29.0,
+   "75%": 55.0,
+   "max": 72.0
+  },
+  "MonthlyCharges": {
+   "count": 7043.0,
+   "mean": 64.76,
+   "std": 30.09,
+   "min": 18.25,
+   "25%": 35.5,
+   "50%": 70.35,
+   "75%": 89.85,
+   "max": 118.75
+  },
+  "TotalCharges": {
+   "count": 7032.0,
+   "mean": 2283.3,
+   "std": 2266.77,
+   "min": 18.8,
+   "25%": 401.45,
+   "50%": 1397.48,
+   "75%": 3794.74,
+   "max": 8684.8
+  }
+ },
+ "rates": {
+  "Contract": {
+   "Month-to-month": 0.427,
+   "One year": 0.113,
+   "Two year": 0.028
+  },
+  "InternetService": {
+   "Fiber optic": 0.419,
+   "DSL": 0.19,
+   "No": 0.074
+  },
+  "PaymentMethod": {
+   "Electronic check": 0.453,
+   "Mailed check": 0.191,
+   "Bank transfer (automatic)": 0.167,
+   "Credit card (automatic)": 0.152
+  },
+  "OnlineSecurity": {
+   "No": 0.418,
+   "Yes": 0.146,
+   "No internet service": 0.074
+  },
+  "TechSupport": {
+   "No": 0.416,
+   "Yes": 0.152,
+   "No internet service": 0.074
+  },
+  "PaperlessBilling": {
+   "Yes": 0.336,
+   "No": 0.163
+  },
+  "SeniorCitizen": {
+   "1": 0.417,
+   "0": 0.236
+  },
+  "Partner": {
+   "No": 0.33,
+   "Yes": 0.197
+  },
+  "Dependents": {
+   "No": 0.313,
+   "Yes": 0.155
+  },
+  "gender": {
+   "Female": 0.269,
+   "Male": 0.262
+  }
+ },
+ "top_corr": {
+  "neg": {
+   "tenure": -0.352,
+   "Contract_Two year": -0.302,
+   "OnlineSecurity_No internet service": -0.228,
+   "OnlineBackup_No internet service": -0.228,
+   "TechSupport_No internet service": -0.228,
+   "StreamingMovies_No internet service": -0.228
+  },
+  "pos": {
+   "StreamingTV_Yes": 0.063,
+   "SeniorCitizen": 0.151,
+   "PaperlessBilling_Yes": 0.192,
+   "MonthlyCharges": 0.193,
+   "PaymentMethod_Electronic check": 0.302,
+   "InternetService_Fiber optic": 0.308
+  }
+ },
+ "num_corr": {
+  "tenure": {
+   "tenure": 1.0,
+   "MonthlyCharges": 0.248,
+   "TotalCharges": 0.826
+  },
+  "MonthlyCharges": {
+   "tenure": 0.248,
+   "MonthlyCharges": 1.0,
+   "TotalCharges": 0.651
+  },
+  "TotalCharges": {
+   "tenure": 0.826,
+   "MonthlyCharges": 0.651,
+   "TotalCharges": 1.0
+  }
+ },
+ "tenure_bin_rate": {
+  "0-12": 0.474,
+  "13-24": 0.287,
+  "25-48": 0.204,
+  "49-72": 0.095
+ },
+ "monthly_mean_by_churn": {
+  "No": 61.27,
+  "Yes": 74.44
+ },
+ "tenure_median_by_churn": {
+  "No": 38.0,
+  "Yes": 10.0
+ },
+ "fiber_monthly_mean": {
+  "DSL": 58.1,
+  "Fiber optic": 91.5,
+  "No": 21.08
+ }
+}

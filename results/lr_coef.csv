@@ -1,0 +1,13 @@
+,0
+tenure,-0.487
+Contract_Two year,-0.455
+InternetService_DSL,-0.265
+MultipleLines_No,-0.203
+PhoneService_Yes,-0.198
+OnlineSecurity_Yes,-0.197
+Dependents_Yes,-0.178
+PaperlessBilling_Yes,0.232
+InternetService_Fiber optic,0.235
+tenure_group_0-12,0.243
+MonthlyCharges,0.296
+Contract_Month-to-month,0.443

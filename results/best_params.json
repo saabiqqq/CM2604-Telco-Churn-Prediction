@@ -1,0 +1,23 @@
+{
+ "KNN": {
+  "n_neighbors": 41,
+  "p": 1,
+  "weights": "uniform",
+  "cv_best_F1": 0.5934867864385088
+ },
+ "Logistic Regression": {
+  "C": 0.01,
+  "class_weight": "balanced",
+  "penalty": "l2",
+  "solver": "liblinear",
+  "cv_best_F1": 0.6292399965851033
+ },
+ "Random Forest": {
+  "class_weight": "balanced_subsample",
+  "max_depth": 14,
+  "max_features": "sqrt",
+  "min_samples_leaf": 5,
+  "n_estimators": 300,
+  "cv_best_F1": 0.6342696923629203
+ }
+}
